@@ -4,7 +4,6 @@ import { motion } from 'framer-motion';
 import { createTheme, ThemeProvider } from '@mui/material/styles';
 import { useNavigate } from 'react-router-dom';
 import { useDispatch, useSelector } from 'react-redux';
-import ResumeAnalyzer from '../components/ResumeAnalyzer';
 import axios from 'axios';
 
 import '../styles/LandingPage.css';
@@ -161,32 +160,6 @@ const LandingPage = () => {
                 >
                   Get Started
                 </Button>
-
-                {/* Resume Analyzer Text Inline */}
-                <Typography
-                  variant="h5"
-                  sx={{
-                  fontWeight: 900,
-                  border: '3px solid #1976d2',
-                  display: 'block',
-                  backgroundColor: '#1976d2',
-                  color: '#fff',       // Make text white for contrast
-                  p: 2,
-                  mt: 2,
-                  cursor: 'default',
-                  borderRadius: '12px', // <-- rounded border
-                  textAlign: 'center',  // optional: center text
-                }}
-
-                >
-                  Analyze Your Resume
-                </Typography>
-                <Typography variant="body1" sx={{ mt: 1, mb: 3 ,fontWeight: 700}}>
-                  Upload your resume (PDF or DOCX) to get instant insights about your skills, experience, and overall score.
-                </Typography>
-
-                {/* ResumeAnalyzer component */}
-                <ResumeAnalyzer token={currentUser?.token} />
               </motion.div>
             </Container>
           </div>

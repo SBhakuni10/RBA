@@ -1,0 +1,183 @@
+/* Main container */
+.template3-container {
+  width: 820px;
+  min-height: 1150px;
+  display: flex;
+  background: #ffffff;
+  overflow: hidden;
+  border-radius: 10px;
+  box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1);
+  font-family: "Poppins", sans-serif;
+}
+
+/* LEFT SIDE */
+.left-side {
+  width: 32%;
+  background: #153450;
+  color: white;
+  padding: 30px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+/* Profile Picture */
+.profile-pic-box {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 0 auto;
+  border: 4px solid white;
+}
+
+.profile-pic {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Sidebar Titles */
+.sidebar-title {
+  font-size: 16px;
+  font-weight: 600;
+  border-bottom: 2px solid white;
+  padding-bottom: 5px;
+  margin-bottom: 5px;
+  letter-spacing: 1px;
+}
+
+/* Sidebar Text */
+.left-side p, 
+.left-side li {
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+.left-side ul {
+  padding-left: 15px;
+}
+
+/* RIGHT SIDE */
+.right-side {
+  width: 68%;
+  padding: 35px 40px;
+}
+
+/* Name */
+.name {
+  font-size: 38px;
+  font-weight: 700;
+  color: #153450;
+  margin: 0;
+}
+
+.name span {
+  color: #2a5275;
+}
+
+/* Designation */
+.designation {
+  font-size: 16px;
+  font-weight: 500;
+  color: #3b3b3b;
+  margin-bottom: 25px;
+}
+
+/* Section Titles */
+.section-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #153450;
+  margin-top: 25px;
+  margin-bottom: 8px;
+  border-bottom: 2px solid #153450;
+  width: fit-content;
+}
+
+/* Description Text */
+.desc {
+  font-size: 14px;
+  line-height: 1.6;
+  margin-bottom: 15px;
+}
+
+/* Experience Block */
+.exp-block {
+  margin-bottom: 12px;
+}
+
+.exp-block strong {
+  font-size: 15px;
+  color: #153450;
+}
+
+.exp-block small {
+  display: block;
+  margin-bottom: 6px;
+  color: #555;
+}
+
+.exp-block ul {
+  padding-left: 18px;
+}
+
+.exp-block ul li {
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+/* Project Block */
+.proj-block {
+  margin-bottom: 15px;
+}
+
+.proj-block strong {
+  font-size: 15px;
+  color: #153450;
+}
+
+.proj-block i {
+  font-size: 13px;
+  color: #555;
+}
+
+.proj-block a {
+  margin-left: 8px;
+  text-decoration: none;
+  color: #153450;
+  font-weight: bold;
+}
+
+.proj-block ul {
+  padding-left: 18px;
+}
+
+.proj-block ul li {
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+/* Achievements */
+.right-side ul {
+  padding-left: 18px;
+}
+
+.right-side ul li {
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .template3-container {
+    flex-direction: column;
+    width: 100%;
+  }
+  .left-side, .right-side {
+    width: 100%;
+  }
+  .right-side {
+    padding: 25px;
+  }
+}
